@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2ec91248-0ab9-4f7c-a845-70325103fe54" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="2ec91248-0ab9-4f7c-a845-70325103fe54" name="更改" comment="基本框架完善">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -172,8 +174,17 @@
       <workItem from="1762089803177" duration="11902000" />
       <workItem from="1763618881802" duration="766000" />
       <workItem from="1763620568941" duration="141000" />
-      <workItem from="1763620744208" duration="5988000" />
+      <workItem from="1763620744208" duration="6546000" />
     </task>
+    <task id="LOCAL-00001" summary="基本框架完善">
+      <option name="closed" value="true" />
+      <created>1763639831159</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763639831159</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -201,5 +212,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="基本框架完善" />
+    <option name="LAST_COMMIT_MESSAGE" value="基本框架完善" />
   </component>
 </project>
