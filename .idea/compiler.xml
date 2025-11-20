@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="child-api" />
+        <module name="child-common" />
+        <module name="child-system" />
+        <module name="child-core" />
+        <module name="child-framework" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="child-program-backend" target="17" />
+      <module name="dawn" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="child-api" options="-parameters" />
+      <module name="child-common" options="-parameters" />
+      <module name="child-core" options="-parameters" />
+      <module name="child-framework" options="-parameters" />
+      <module name="child-program-backend" options="-parameters" />
+      <module name="child-system" options="-parameters" />
+      <module name="dawn" options="-parameters" />
+    </option>
+  </component>
+</project>
