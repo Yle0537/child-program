@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/child-program-client/child-program-client.iml" filepath="$PROJECT_DIR$/child-program-client/child-program-client.iml" />
-      <module fileurl="file://$PROJECT_DIR$/child-program-frontend/child-program-frontend.iml" filepath="$PROJECT_DIR$/child-program-frontend/child-program-frontend.iml" />
-    </modules>
-  </component>
-</project>
