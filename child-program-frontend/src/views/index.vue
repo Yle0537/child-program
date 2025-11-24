@@ -50,10 +50,7 @@ const dashboard = ref([
 const navigation = [
   {title: '前往首页', desc: '首页是我们公司的所有内容的介绍', link: '/'},
   {title: '购买课程', desc: '首页是我们公司的所有内容的介绍', link: '/course/list'},
-  {title: '充值会员', desc: '首页是我们公司的所有内容的介绍', link: '/'},
-  {title: '联系我们', desc: '首页是我们公司的所有内容的介绍', link: '/'},
-  {title: '公司介绍', desc: '首页是我们公司的所有内容的介绍', link: '/'},
-  {title: '最新活动', desc: '首页是我们公司的所有内容的介绍', link: '/'}
+  {title: '最新活动', desc: '首页是我们公司的所有内容的介绍', link: '/event'}
 ]
 
 function toClient(link) {

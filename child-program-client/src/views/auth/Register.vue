@@ -113,7 +113,7 @@ onMounted(refreshImage)
               </div>
 
               <p class="auth-desc">
-                本网站是xxx公司社交产品，注册即代表您同意我们的 <a href="#">隐私政策</a>
+                注册即代表您同意我们的 <a href="#">隐私政策</a>
               </p>
               <button type="submit" @click="register" class="auth-btn w-100 mt-5">立即注册</button>
             </div>

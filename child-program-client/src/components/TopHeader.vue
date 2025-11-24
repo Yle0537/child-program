@@ -27,8 +27,8 @@ function logout() {
       <div class="row h-100 align-items-center">
         <div class="col-md-6 col-lg-7">
           <div class="contact-info d-flex align-items-center">
-            <a href="mailto:info@doorsoft"><span class="icon-mail"></span> <span class="text-white contact-desc">demo@example.com</span></a>
-            <a href=""><span class="icon-phone-alt-solid-11"></span> <span class="text-white contact-desc">123 - 456 - 7890</span></a>
+            <a href="mailto:info@doorsoft"><span class="icon-mail"></span> <span class="text-white contact-desc">xxx@xxx.com</span></a>
+            <a href=""><span class="icon-phone-alt-solid-11"></span> <span class="text-white contact-desc">xxx - xxx - xxx</span></a>
           </div>
         </div>
         <div class="col-md-6 col-lg-5">

@@ -37,31 +37,31 @@ function createUserAdvice() {
             <div class="conatct-content-area">
               <div class="section-title-area" style="margin-bottom: 0">
                 <h6>联系我们</h6>
-                <h3 class="mb-4 mt-3">欢迎填写您的意见并投递</h3>
+                <h3 class="mb-4 mt-3">欢迎填写您的意见并提交</h3>
                 <form id="contact-form-mejor" novalidate="novalidate">
                   <div class="form-floating mb-5">
                     <input type="text" v-model="advice.name"
                            class="form-control" id="name" placeholder="Name">
-                    <label class="lable-text" for="name">名字</label>
+                    <label class="lable-text" for="name">姓名</label>
                   </div>
                   <div class="form-floating mb-5">
                     <input type="email"  v-model="advice.email"
                            class="form-control" id="email" placeholder="Email">
-                    <label class="lable-text" for="email">电子邮件</label>
+                    <label class="lable-text" for="email">电子邮箱</label>
                   </div>
                   <div class="form-floating mb-5">
                     <input type="number" v-model="advice.phone"
                            class="form-control" id="phone" placeholder="Phone">
-                    <label class="lable-text" for="phone">手机号</label>
+                    <label class="lable-text" for="phone">联系电话</label>
                   </div>
                   <div class="form-floating mb-5">
                     <textarea class="form-control" v-model="advice.message"
                               placeholder="Message" id="message"></textarea>
-                    <label class="lable-text" for="message">消息</label>
+                    <label class="lable-text" for="message">留言内容</label>
                   </div>
                 </form>
                 <button @click="createUserAdvice"
-                        class="auth-btn w-100">投递意见</button>
+                        class="auth-btn w-100">提交意见</button>
               </div>
             </div>
           </div>
@@ -78,8 +78,8 @@ function createUserAdvice() {
                 <div class="contact-icon">
                   <i class="icon-phone-alt-solid-11"></i>
                 </div>
-                <h4>Contact Phone Number</h4>
-                <p>(603) 555-012 / (603) 555-012</p>
+                <h4>联系电话</h4>
+                <p>xxx-xxx-xxx / xxx-xxxxxxx</p>
               </div>
 
               <!-- SIngle Card -->
@@ -87,8 +87,8 @@ function createUserAdvice() {
                 <div class="contact-icon">
                   <i class="icon-mail"></i>
                 </div>
-                <h4>Our Email Address</h4>
-                <p>michelle.rivera@example.com</p>
+                <h4>电子邮箱</h4>
+                <p>xxx@xxx.com</p>
               </div>
 
               <!-- SIngle Card -->
@@ -96,8 +96,8 @@ function createUserAdvice() {
                 <div class="contact-icon">
                   <i class="icon-Vec1tor"></i>
                 </div>
-                <h4>Our Location</h4>
-                <p>1901 Thornridge Cir. Shiloh, Hawaii 81063</p>
+                <h4>机构地址</h4>
+                <p>xx省xx市xx县xx路xx号</p>
               </div>
             </div>
           </div>

@@ -52,11 +52,7 @@ const teachers = [
               </div>
             </div>
             <div class="about-desc-info-area">
-              <h6 class="mb-4">Engage learners in active learning activities such as discussions,
-                problem-solving
-                exercises, or hands-on demonstrations. Encourage participation and interaction to
-                foster
-                deeper learning and retention of details.</h6>
+              <h6 class="mb-4">引导学习者积极参与讨论、解决问题和动手实践等主动学习活动。鼓励参与和互动，以促进深度学习和知识的长期记忆。</h6>
               <!-- Content Card Area -->
               <div class="about-content-card-area">
                 <div class="row">
@@ -66,8 +62,8 @@ const teachers = [
                       <div class="about-card-icon">
                         <span class="icon-maps-and-flags3 text--primary"></span>
                       </div>
-                      <h4>Flexible shedule</h4>
-                      <p>Offer ongoing support and feedback to learners throughout.</p>
+                      <h4>灵活时间安排</h4>
+                      <p>为学习者提供全程持续的支持和反馈。</p>
                       <span class="about-line-shape"></span>
                     </div>
                   </div>
@@ -78,8 +74,8 @@ const teachers = [
                       <div class="about-card-icon">
                         <span class="icon-maps-and-flags2 text--second"></span>
                       </div>
-                      <h4>Pocket friendly</h4>
-                      <p>Offer ongoing support and feedback to learners throughout.</p>
+                      <h4>价格实惠</h4>
+                      <p>为学习者提供全程持续的支持和反馈。</p>
                       <span class="about-line-shape"></span>
                     </div>
                   </div>
@@ -94,9 +90,6 @@ const teachers = [
       <div class="text-slider-box">
         <div class="slide-box">
           <h2><span>学习 .</span></h2>
-        </div>
-        <div class="slide-box">
-          <h2>柏码 .</h2>
         </div>
         <div class="slide-box">
           <h2>少儿 .</h2>
@@ -120,7 +113,7 @@ const teachers = [
           <div class="col-md-8 col-lg-7">
             <div class="section-title-area text-center wow fadeInRight" data-wow-delay="500ms" style="visibility: visible; animation-delay: 500ms; animation-name: fadeInRight;">
               <h6>公司成立了多久？</h6>
-              <h2 class="mb-0">我们创立了柏码少儿编程已经</h2>
+              <h2 class="mb-0">我们创立了少儿编程俱乐部已经</h2>
             </div>
           </div>
         </div>
@@ -174,11 +167,7 @@ const teachers = [
               <div class="wow fadeInRight" data-wow-delay="500ms" style="visibility: visible; animation-delay: 500ms; animation-name: fadeInRight;">
                 <h6 class="how-sub-title"><span class="icon-open-book-1"></span> 我们的教学流程</h6>
                 <h2>努力让每一个学生都感受到编程开发带来的乐趣</h2>
-                <p>Provide additional resources such as readings, articles, videos, or online
-                  tutorials for learners who want to explore the details further. Offer
-                  recommendations for reputable sources to ensure quality information. Assess
-                  learners' understanding of the details through quizzes, assessments, or
-                  assignments. </p>
+                <p>为希望深入探索知识的学习者提供额外的学习资源，如阅读材料、文章、视频或在线教程。推荐可靠的来源以确保信息质量。通过测验、评估或作业来检验学习者对知识的理解程度。</p>
               </div>
             </div>
           </div>

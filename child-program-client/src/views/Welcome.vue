@@ -51,13 +51,13 @@ const vips = [
               <h6 class="wow fadeInUp" data-wow-delay="500ms"
                   style="visibility: visible; animation-delay: 500ms; animation-name: fadeInUp;"><i
                   class="icon-icon_document_alt"></i>
-                欢迎加入</h6>
+                欢迎来到</h6>
               <h2 class="wow fadeInUp" data-wow-delay="900ms"
                   style="visibility: visible; animation-delay: 900ms; animation-name: fadeInUp;">{{ $t('system.name') }}
               </h2>
               <div class="hero-btn-area mt-5 wow fadeInUp" data-wow-delay="1300ms"
                    style="visibility: visible; animation-delay: 1300ms; animation-name: fadeInUp;">
-                <a class="btn-1" href="about.html">了解更多 <span class="icon-right-arrow-11"></span></a>
+                <a class="btn-1" href="about">了解更多 <span class="icon-right-arrow-11"></span></a>
               </div>
             </div>
           </div>
@@ -105,11 +105,11 @@ const vips = [
                 </div>
 
                 <div class="care-content-text">
-                  <h4>Java全套实战路线</h4>
+                  <h4>图形化编程启蒙</h4>
                   <p>
-                    从JavaSE入门开始学习，接着是JavaWeb网页后端开发，JSP大学课设折磨，SSM框架学习，SpringBoot一步到位，SpringCloud天天更新</p>
+                    通过拖拽积木的方式学习编程思维，适合零基础的孩子入门，培养逻辑思维能力和创造力</p>
                   <div class="care-count-info">
-                    <p class="mb-0"><span>课时:</span> 约2小时45分钟</p>
+                    <p class="mb-0"><span>课时:</span> 约15课时</p>
                   </div>
                 </div>
               </div>
@@ -130,10 +130,10 @@ const vips = [
                 </div>
 
                 <div class="care-content-text">
-                  <h4>Scratch模块编程</h4>
-                  <p>适用于中国宝宝体制的，少儿编程软件，像拼图一样进行程序开发和设计，网页上可以出现动画实时交互</p>
+                  <h4>Python趣味编程</h4>
+                  <p>学习简单易懂的Python语言，制作小游戏、绘制有趣图案，让孩子轻松掌握编程技能</p>
                   <div class="care-count-info">
-                    <p class="mb-0"><span>课时:</span> 约2小时45分钟</p>
+                    <p class="mb-0"><span>课时:</span> 约30课时</p>
                   </div>
                 </div>
               </div>
@@ -154,10 +154,10 @@ const vips = [
                 </div>
 
                 <div class="care-content-text">
-                  <h4>树莓派单片机编程</h4>
-                  <p>使用Python加树莓派进行编程开发，学习机器视觉，AI人工智能，制造智能小车，编写小车循迹算法</p>
+                  <h4>机器人编程创客</h4>
+                  <p>结合硬件设备，通过编程控制机器人完成各种任务，提升动手实践能力和创新思维</p>
                   <div class="care-count-info">
-                    <p class="mb-0"><span>课时:</span> 约2小时45分钟</p>
+                    <p class="mb-0"><span>课时:</span> 约40课时</p>
                   </div>
                 </div>
               </div>
@@ -179,10 +179,10 @@ const vips = [
                   style="visibility: visible; animation-delay: 500ms; animation-name: fadeInDown;">欢迎加入我们</h6>
               <h2 class="wow fadeInDown" data-wow-delay="700ms"
                   style="visibility: visible; animation-delay: 700ms; animation-name: fadeInDown;">
-                加入少儿编程俱乐部，让自己的孩子赢在起跑线</h2>
+                加入少儿编程俱乐部，让孩子赢在起跑线</h2>
               <p class="mb-5 wow fadeInDown" data-wow-delay="900ms"
                  style="visibility: visible; animation-delay: 900ms; animation-name: fadeInDown;">
-                现在加入会员，还送价值288的入会大礼包，双十一特惠活动
+                现在加入会员，还送价值288元的新手大礼包，限时优惠活动
               </p>
               <a class="btn-1 wow fadeInDown" data-wow-delay="1100ms" href="#"
                  style="visibility: visible; animation-delay: 1100ms; animation-name: fadeInDown;">了解更多 <span
@@ -190,7 +190,7 @@ const vips = [
             </div>
           </div>
 
-          <div v-for="vip in vips" class="col-md-6 col-lg-4">
+          <div v-for="vip in vips" :key="vip.id" class="col-md-6 col-lg-4">
             <div :class="vip.colorClass" class="cate-price-card wow fadeInUp"
                  data-wow-delay="700ms" style="visibility: visible; animation-delay: 700ms; animation-name: fadeInUp;">
               <div class="cate-price-body">
@@ -199,9 +199,9 @@ const vips = [
                   <span class="cate-price-title">￥{{ vip.price }} /</span>
                   <span class="month-desc">月</span>
                 </h2>
-                <h6>{{ vip.limit }} 个小朋友可用</h6>
+                <h6>限{{ vip.limit }}个名额</h6>
                 <ul>
-                  <li v-for="item in vip.desc">{{ item }}</li>
+                  <li v-for="(item, index) in vip.desc" :key="index">{{ item }}</li>
                 </ul>
 
                 <div class="price-btn-area">
@@ -247,20 +247,15 @@ const vips = [
                 </div>
               </div>
 
-              <div class="play-btn">
-                <div class="video_player_btn">
-                  <a class="popup-video" href="https://www.youtube.com/watch?v=eEzD-Y97ges"><span
-                      class="icon-Polygon-1"></span></a>
-                </div>
-              </div>
+
             </div>
           </div>
 
           <div class="col-lg-6">
             <div class="certi-title-area wow fadeInRight" data-wow-delay="900ms"
                  style="visibility: visible; animation-delay: 900ms; animation-name: fadeInRight;">
-              <h6 class="certi-sub-title"><span class="icon-open-book-1"></span> 保证和认证</h6>
-              <h2>在线学习，随时随地。</h2>
+              <h6 class="certi-sub-title"><span class="icon-open-book-1"></span> 教学保障</h6>
+              <h2>专业教学，放心选择</h2>
 
               <!-- Single Card -->
               <div class="certi-single-card d-flex align-items-center">
@@ -270,8 +265,8 @@ const vips = [
                   </div>
                 </div>
                 <div class="certi-card-info">
-                  <h4>全天课程</h4>
-                  <p>所有会员计划均提供30天满意度保证。</p>
+                  <h4>专业师资</h4>
+                  <p>所有教师均具备计算机专业背景和丰富教学经验</p>
                 </div>
               </div>
 
@@ -283,8 +278,8 @@ const vips = [
                   </div>
                 </div>
                 <div class="certi-card-info">
-                  <h4>知识类</h4>
-                  <p>所有会员计划均提供30天满意度保证。</p>
+                  <h4>因材施教</h4>
+                  <p>根据每个孩子的特点制定个性化学习方案</p>
                 </div>
               </div>
 
@@ -296,8 +291,8 @@ const vips = [
                   </div>
                 </div>
                 <div class="certi-card-info">
-                  <h4>临时请求</h4>
-                  <p>所有会员计划均提供30天满意度保证。</p>
+                  <h4>效果保障</h4>
+                  <p>不满意30天内无条件退款</p>
                 </div>
               </div>
             </div>
@@ -323,8 +318,8 @@ const vips = [
               </div>
               <!-- text -->
               <div class="counter-2-text">
-                <h2><span class="counter">23</span><span>k</span></h2>
-                <p>在线课程</p>
+                <h2><span class="counter">50</span><span>+</span></h2>
+                <p>专业课程</p>
               </div>
             </div>
           </div>
@@ -339,8 +334,8 @@ const vips = [
               </div>
               <!-- text -->
               <div class="counter-2-text">
-                <h2><span class="counter">5</span><span>k+</span></h2>
-                <p>在线课程</p>
+                <h2><span class="counter">1000</span><span>+</span></h2>
+                <p>满意学员</p>
               </div>
             </div>
           </div>
@@ -355,8 +350,8 @@ const vips = [
               </div>
               <!-- text -->
               <div class="counter-2-text">
-                <h2><span class="counter">58</span><span>k+</span></h2>
-                <p>在线学生</p>
+                <h2><span class="counter">98</span><span>%</span></h2>
+                <p>家长推荐</p>
               </div>
             </div>
           </div>
@@ -387,8 +382,8 @@ const vips = [
           <div class="col-lg-7">
             <div class="section-title-area text-center wow fadeInDown" data-wow-delay="500ms"
                  style="visibility: visible; animation-delay: 500ms; animation-name: fadeInDown;">
-              <h6>投资组合</h6>
-              <h2 class="mb-0">我们多彩的旅程</h2>
+              <h6>学习成果展示</h6>
+              <h2 class="mb-0">孩子们的作品</h2>
             </div>
           </div>
         </div>
@@ -548,8 +543,8 @@ const vips = [
           <div class="col-lg-6">
             <div class="section-title-area text-center wow fadeInDown" data-wow-delay="500ms"
                  style="visibility: visible; animation-delay: 500ms; animation-name: fadeInDown;">
-              <h6>事件</h6>
-              <h2 class="mb-0">即将到来的活动</h2>
+              <h6>精彩活动</h6>
+              <h2 class="mb-0">近期活动安排</h2>
             </div>
           </div>
         </div>
@@ -571,11 +566,11 @@ const vips = [
               <div class="single-event-card d-flex align-items-center wow fadeInRight" data-wow-delay="900ms"
                    style="visibility: visible; animation-delay: 900ms; animation-name: fadeInRight;">
                 <div class="event-price">
-                  <h5>$30</h5>
+                  <h5>免费</h5>
                 </div>
                 <div class="event-card-content">
-                  <p>Age: 2-4 Years Time: 9.00 - 11.00</p>
-                  <h4>魔法公主生日派对</h4>
+                  <p>年龄: 6-12岁 时间: 周六 9:00 - 11:00</p>
+                  <h4>Scratch编程体验课</h4>
                 </div>
               </div>
 
@@ -583,11 +578,11 @@ const vips = [
               <div class="single-event-card d-flex align-items-center wow fadeInRight" data-wow-delay="1100ms"
                    style="visibility: visible; animation-delay: 1100ms; animation-name: fadeInRight;">
                 <div class="event-price">
-                  <h5>$100</h5>
+                  <h5>￥50</h5>
                 </div>
                 <div class="event-card-content">
-                  <p>Age: 2-4 Years Time: 9.00 - 11.00</p>
-                  <h4>运动会嘉年华</h4>
+                  <p>年龄: 8-15岁 时间: 周日 14:00 - 16:00</p>
+                  <h4>Python趣味编程竞赛</h4>
                 </div>
               </div>
 
@@ -595,11 +590,11 @@ const vips = [
               <div class="single-event-card d-flex align-items-center wow fadeInRight" data-wow-delay="1300ms"
                    style="visibility: visible; animation-delay: 1300ms; animation-name: fadeInRight;">
                 <div class="event-price">
-                  <h5>$10</h5>
+                  <h5>￥80</h5>
                 </div>
                 <div class="event-card-content">
-                  <p>Age: 2-4 Years Time: 9.00 - 11.00</p>
-                  <h4>文化多样性周 </h4>
+                  <p>年龄: 10-16岁 时间: 周六 15:00 - 17:00</p>
+                  <h4>机器人编程挑战赛</h4>
                 </div>
               </div>
 
@@ -607,11 +602,11 @@ const vips = [
               <div class="single-event-card d-flex align-items-center wow fadeInRight" data-wow-delay="1500ms"
                    style="visibility: hidden; animation-delay: 1500ms; animation-name: none;">
                 <div class="event-price">
-                  <h5>$30</h5>
+                  <h5>免费</h5>
                 </div>
                 <div class="event-card-content">
-                  <p>魔法纸盘艺术画廊</p>
-                  <h4>魔法公主生日派对 </h4>
+                  <p>亲子活动 时间: 周末</p>
+                  <h4>家长开放日暨作品展示 </h4>
                 </div>
               </div>
 
@@ -634,8 +629,8 @@ const vips = [
           <div class="col-md-8 col-lg-7">
             <div class="section-title-area text-center  wow fadeInDown" data-wow-delay="500ms"
                  style="visibility: visible; animation-delay: 500ms; animation-name: fadeInDown;">
-              <h6>我们的客户反馈</h6>
-              <h2 class="mb-0">他们对我们课程的评价</h2>
+              <h6>家长评价</h6>
+              <h2 class="mb-0">听听家长们怎么说</h2>
             </div>
           </div>
         </div>
@@ -662,17 +657,20 @@ const vips = [
               <!-- If we need navigation buttons -->
               <div class="testimonials-3-navigation-wrapper position-relative">
                 <div class="common-slider-navigation">
-                  <button aria-controls="swiper-wrapper-bab3cf46d0795ae5" aria-label="Previous slide" class="client-active-1-button-prev"
+                  <button aria-controls="swiper-wrapper-bab3cf46d0795ae5" aria-label="Previous slide"
+                          class="client-active-1-button-prev"
                           tabindex="0"><span class="icon-arrow-right"></span>
                   </button>
-                  <button aria-controls="swiper-wrapper-bab3cf46d0795ae5" aria-label="Next slide" class="client-active-1-button-next"
+                  <button aria-controls="swiper-wrapper-bab3cf46d0795ae5" aria-label="Next slide"
+                          class="client-active-1-button-next"
                           tabindex="0"><span class="icon-right"></span></button>
                 </div>
               </div>
               <div id="swiper-wrapper-bab3cf46d0795ae5" aria-live="off" class="swiper-wrapper"
                    style="transition-duration: 3000ms; transform: translate3d(-1076px, 0px, 0px);">
                 <div aria-label="1 / 1"
-                     class="swiper-slide swiper-slide-duplicate swiper-slide-next swiper-slide-duplicate-prev" data-swiper-slide-index="0" role="group"
+                     class="swiper-slide swiper-slide-duplicate swiper-slide-next swiper-slide-duplicate-prev"
+                     data-swiper-slide-index="0" role="group"
                      style="width: 468px; margin-right: 70px;">
                   <div class="client-slider-home-2">
 
@@ -694,13 +692,8 @@ const vips = [
                           </div>
                         </div>
 
-                        <p>“教育精通对我们的女儿来说是一次难得的经历，
-                          百合。这
-                          包容且充实的氛围不仅帮助了她
-                          学术
-                          同时也促进了她的社交和情感发展
-                          发展。我们
-                          感谢那些关怀且敬业的工作人员。”</p>
+                        <p>
+                          "孩子在这里学习编程半年多了，从最初对电脑一窍不通到现在能独立完成小游戏制作，变化真的很大。老师们都很有耐心，会根据孩子的特点调整教学方式，非常感谢！"</p>
                         <!-- client info -->
                         <div class="client-footer d-flex align-items-end justify-content-between">
                           <div class="d-flex align-items-center">
@@ -708,8 +701,8 @@ const vips = [
                               <span class="icon-Frame"></span>
                             </div>
                             <div class="client-info">
-                              <h4>Bessie Cooper</h4>
-                              <p>Nintendo</p>
+                              <h4>李妈妈</h4>
+                              <p>小学三年级家长</p>
                             </div>
                           </div>
                         </div>
@@ -720,7 +713,8 @@ const vips = [
                 </div>
                 <!-- single block -->
                 <div aria-label="1 / 1"
-                     class="swiper-slide swiper-slide-duplicate-active swiper-slide-prev swiper-slide-duplicate-next" data-swiper-slide-index="0" role="group"
+                     class="swiper-slide swiper-slide-duplicate-active swiper-slide-prev swiper-slide-duplicate-next"
+                     data-swiper-slide-index="0" role="group"
                      style="width: 468px; margin-right: 70px;">
                   <div class="client-slider-home-2">
 
@@ -742,13 +736,8 @@ const vips = [
                           </div>
                         </div>
 
-                        <p>“教育精通对我们的女儿来说是一次难得的经历，
-                          百合。这
-                          包容且充实的氛围不仅帮助了她
-                          学术
-                          同时也促进了她的社交和情感发展
-                          发展。我们
-                          感谢那些关怀且敬业的工作人员。”</p>
+                        <p>
+                          "我家孩子本来数学成绩一般，在这里学习编程后，逻辑思维明显提升了，现在数学成绩也进步了不少。课程设置很合理，既有理论又有实践，孩子每次都期待上课。"</p>
                         <!-- client info -->
                         <div class="client-footer d-flex align-items-end justify-content-between">
                           <div class="d-flex align-items-center">
@@ -756,8 +745,8 @@ const vips = [
                               <span class="icon-Frame"></span>
                             </div>
                             <div class="client-info">
-                              <h4>Bessie Cooper</h4>
-                              <p>Nintendo</p>
+                              <h4>张爸爸</h4>
+                              <p>小学五年级家长</p>
                             </div>
                           </div>
                         </div>
@@ -767,7 +756,8 @@ const vips = [
                   </div>
                 </div>
                 <div aria-label="1 / 1"
-                     class="swiper-slide swiper-slide-duplicate swiper-slide-active swiper-slide-duplicate-prev" data-swiper-slide-index="0" role="group"
+                     class="swiper-slide swiper-slide-duplicate swiper-slide-active swiper-slide-duplicate-prev"
+                     data-swiper-slide-index="0" role="group"
                      style="width: 468px; margin-right: 70px;">
                   <div class="client-slider-home-2">
 
@@ -789,13 +779,8 @@ const vips = [
                           </div>
                         </div>
 
-                        <p>“教育精通对我们的女儿来说是一次难得的经历，
-                          百合。这
-                          包容且充实的氛围不仅帮助了她
-                          学术
-                          同时也促进了她的社交和情感发展
-                          发展。我们
-                          感谢那些关怀且敬业的工作人员。”</p>
+                        <p>
+                          "孩子从小就喜欢捣鼓电子产品，来到这里后找到了兴趣方向。现在不仅能自己编小程序，还会教我和他爸爸一些简单的编程知识，感觉孩子长大了，很有成就感！"</p>
                         <!-- client info -->
                         <div class="client-footer d-flex align-items-end justify-content-between">
                           <div class="d-flex align-items-center">
@@ -803,8 +788,8 @@ const vips = [
                               <span class="icon-Frame"></span>
                             </div>
                             <div class="client-info">
-                              <h4>Bessie Cooper</h4>
-                              <p>Nintendo</p>
+                              <h4>王妈妈</h4>
+                              <p>初中一年级家长</p>
                             </div>
                           </div>
                         </div>
@@ -823,5 +808,8 @@ const vips = [
 </template>
 
 <style scoped>
-
+.three {
+  background-color: #e8f4ff;
+  border: 2px solid #409eff;
+}
 </style>

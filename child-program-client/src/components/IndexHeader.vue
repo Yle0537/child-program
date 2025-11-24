@@ -63,17 +63,7 @@ onMounted(useHeaderSticky)
               </ul>
             </li>
           </ul>
-
           <div class="cart-search-area ml-auto d-flex align-items-center">
-            <div class="search-home-2">
-              <div class="header-action">
-                <div class="search-toggle-open header-search">
-                  <div class="search-icon">
-                    <span class="icon-icon_search2"></span>
-                  </div>
-                </div>
-              </div>
-            </div>
             <div class="cart-btn-area relative">
               <a href="/cart" class="relative"><span class="icon-icon_cart_alt"></span></a>
               <div class="cart-badge bg--dark">{{ account.cart.count }}</div>

@@ -1,5 +1,5 @@
 <script setup>
-import {onMounted, reactive} from "vue";
+import {onMounted, reactive, ref} from "vue";
 import request from "@/net/index.js";
 import Swal from "sweetalert2";
 import router from "@/router/index.js";
@@ -18,6 +18,13 @@ const form = reactive({
   password: '',
   code: ''
 })
+
+// 添加密码可见性控制
+const passwordVisible = ref(false)
+
+function togglePasswordVisibility() {
+  passwordVisible.value = !passwordVisible.value
+}
 
 function login() {
   request.post('/login', {
@@ -74,13 +81,16 @@ onMounted(refreshImage)
                   *</label>
               </div>
               <div class="form-floating relative mb-4">
-                <input type="password" class="form-control relative" id="floatingPassword2"
+                <!-- 修改密码输入框类型根据passwordVisible动态切换 -->
+                <input :type="passwordVisible ? 'text' : 'password'"
+                       class="form-control relative" id="floatingPassword2"
                        v-model="form.password"
                        placeholder="Password *">
                 <label class="lable-text" for="floatingPassword2">密码 *</label>
 
-                <div class="password-key">
-                  <i class="icon-eye"></i>
+                <div class="password-key" @click="togglePasswordVisibility">
+                  <!-- 根据passwordVisible状态切换图标 -->
+                  <i :class="passwordVisible ? 'icon-eye-off' : 'icon-eye'"></i>
                 </div>
               </div>
               <div class="row">
@@ -118,5 +128,8 @@ onMounted(refreshImage)
 </template>
 
 <style scoped>
-
+/* 添加密码眼睛图标样式 */
+.password-key {
+  cursor: pointer;
+}
 </style>

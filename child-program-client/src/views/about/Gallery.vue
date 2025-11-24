@@ -6,7 +6,7 @@ import HeaderBreadcrumb from "@/components/HeaderBreadcrumb.vue";
 <template>
   <div>
     <header-breadcrumb :path="['关于我们', '画廊']"/>
-    <div class="portfolio-area single-page-gallery">
+    <div class="portfolio-area single-page-gallery" style="margin-bottom:  240px;">
       <div class="container">
         <div class="row g-4 g-lg-5 gallery-area" style="position: relative; height: 612.641px;">
           <!-- Card -->

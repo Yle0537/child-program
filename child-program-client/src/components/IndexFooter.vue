@@ -21,49 +21,10 @@
         <div class="row justify-content-between">
           <div class="col-12 col-sm-6 col-lg-3">
             <div class="me-4">
-              <a class="mb-4 d-block footer-logo" href="#">
-                <img src="/img/core-img/logo-2.png" alt="">
-              </a>
               <p class="footer-desc">超过 18,000+ 小朋友在我们这学习算竟</p>
-
-              <div class="footer-contact-info wow fadeInLeft" data-wow-delay="700ms" style="visibility: visible; animation-delay: 700ms; animation-name: fadeInLeft;">
-                <ul>
-                  <li><a href="#"><span class="icon-facebook-f"></span></a></li>
-                  <li><a href="#"><span class="icon-instagram"></span></a></li>
-                  <li><a href="#"><span class="icon-linkedin-in"></span></a></li>
-                  <li><a href="#"><span class="icon-instagram"></span></a></li>
-                </ul>
-              </div>
             </div>
           </div>
 
-          <div class="col-12 col-sm-6 col-lg-2">
-            <div class="quick-links-nav">
-              <h5 class="mb-3 text-white">探索</h5>
-              <span class="footer-shape-1"></span>
-              <span class="footer-shape-2"></span>
-              <ul>
-                <li><a href="#">GMAT Coaching</a></li>
-                <li><a href="#">GRE Coaching</a></li>
-                <li><a href="#">IELTS Coaching</a></li>
-                <li><a href="#">TOEFL Coaching</a></li>
-                <li><a href="#">SAT Coaching</a></li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-2">
-            <div class="quick-links-nav">
-              <h5 class="mb-3 text-white">友情链接</h5>
-              <ul>
-                <li><a href="#">SAT Coaching</a></li>
-                <li><a href="#">IELTS Coaching</a></li>
-                <li><a href="#">GRE Coaching</a></li>
-                <li><a href="#">GMAT Coaching</a></li>
-                <li><a href="#">TOEFL Coaching</a></li>
-              </ul>
-            </div>
-          </div>
 
           <div class="col-12 col-sm-6 col-lg-3">
             <div class="quick-contact-nav">
@@ -72,13 +33,13 @@
               <span class="footer-shape-2"></span>
               <ul>
                 <li>
-                  <p><span class="icon-incoming-call"></span> +(86) 10086</p>
+                  <p><span class="icon-incoming-call"></span> +(86) xxx</p>
                 </li>
                 <li>
-                  <p><span class="icon-email"></span> test@example.com</p>
+                  <p><span class="icon-email"></span> xxx@xxx.com</p>
                 </li>
                 <li>
-                  <p><span class="icon-map"></span> XX省XX市 XXX 宾馆</p>
+                  <p><span class="icon-map"></span> XX省XX市 XXX </p>
                 </li>
               </ul>
             </div>
